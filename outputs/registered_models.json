@@ -1,0 +1,28 @@
+[
+  {
+    "run_id": "5d1a228b71214f6abdadd7ac73e90d17",
+    "model_name": "rf",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 6,
+      "min_samples_split": 2
+    },
+    "registered_version": 1
+  },
+  {
+    "run_id": "03841d8f75524b64a60fcb99e1ea0126",
+    "model_name": "logreg",
+    "params": {
+      "C": 1.0
+    },
+    "registered_version": 2
+  },
+  {
+    "run_id": "c25815bec95f4f2c88742efac06f8a25",
+    "model_name": "logreg",
+    "params": {
+      "C": 10.0
+    },
+    "registered_version": 3
+  }
+]
